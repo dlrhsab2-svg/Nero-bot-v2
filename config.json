@@ -7,7 +7,7 @@
     "enable": false,
     "ignoreCommand": []
   },
-  "adminBot": [],
+  "adminBot": [61596970375771],
   "whiteListMode": {
     "enable": false,
     "whiteListIds": []
